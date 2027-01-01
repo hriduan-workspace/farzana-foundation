@@ -224,7 +224,7 @@ def footer() -> str:
     </div>
     <div class="footer-legal">
       <p>{esc(STATUS_LINE)}</p>
-      <p>Rebuild checkpoint 0.2.0: 1 January 2027. Custom domain skipped for now by Hriduan direction.</p>
+      <p>Rebuild checkpoint 0.3.0: 1 January 2027. Custom domain skipped for now by Hriduan direction.</p>
     </div>
   </div>
 </footer>"""
