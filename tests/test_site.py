@@ -273,7 +273,7 @@ class ContentTruthTests(unittest.TestCase):
         for route in ROUTES:
             content = read(route)
             for match in re.findall(r'(?:src|href)="(https?://[^"]+)"', content):
-                if match.startswith(BASE_URL):
+                if match.startswith(BASE_URL) or match == "https://hriduan-workspace.github.io/omor-consortium/":
                     continue
                 self.fail(f"{route} loads external resource {match}")
 
@@ -385,7 +385,7 @@ class BaseUrlSwitchTests(unittest.TestCase):
             self.assertIn('<meta property="og:url" content="https://example.org/about/">', document)
             self.assertIn('content="https://example.org/assets/og-image.svg"', document)
             self.assertIn('"url": "https://example.org/about/"', document)
-            self.assertNotIn("github.io", document)
+            self.assertNotIn("omor-foundation/", document.replace("https://example.org", ""))
             self.assertIn("<loc>https://example.org/about/</loc>", build_site.sitemap_xml())
             self.assertIn("Sitemap: https://example.org/sitemap.xml", build_site.robots_txt())
             # Internal links stay clean and relative through the switch.

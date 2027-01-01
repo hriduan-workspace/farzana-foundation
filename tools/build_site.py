@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 SITE_NAME = "Omor Foundation"
+CONSORTIUM_URL = "https://hriduan-workspace.github.io/omor-consortium/"
 
 
 def load_site_config() -> dict:
@@ -211,7 +212,7 @@ def footer() -> str:
       <div>
         <h2>Network</h2>
         <p><strong>Omor Consortium</strong> is the parent investment company for the businesses. It is the only direct connection to the Foundation. It may promote Foundation events and operations. Promotion never implies Consortium ownership of charity funds.</p>
-        <p>Omor Consortium live URL: Not stated. Links activate after Hriduan approves the live addresses.</p>
+        <p><a href="{CONSORTIUM_URL}">Visit Omor Consortium</a>. This site links outward only to Omor Consortium and to pages inside this Foundation site. Nothing else.</p>
       </div>
     </div>
     <div class="footer-bar">
@@ -239,6 +240,58 @@ def breadcrumbs(current: str, label: str) -> str:
     <li><span aria-current="page">{esc(label)}</span></li>
   </ol>
 </nav>"""
+
+
+EXTRA = {
+ "/": ("How help will travel", "assets/programme-food-security.jpg", "Food relief parcels stacked ready for planned distribution", [
+   ("One door in", "Support from any business reaches the Foundation through Omor Consortium first. Written agreements record fair value or donation in kind."),
+   ("Proof before promotion", "Every future appeal publishes its target, its evidence standard and its reporting date before money moves."),
+   ("Dignity in delivery", "Planned distribution protects privacy, choice and safety for every household served.")]),
+ "/about/": ("Governance in depth", "assets/programme-care-support.jpg", "Calm community support room with care parcels and a ledger desk", [
+   ("Separate by design", "Separate registration, banking, accounting, audit and safeguarding keep charity funds apart from every business account."),
+   ("Founder accountability", "Hriduan Omor Siam leads the Foundation directly. Trustees and officers publish by name after appointment."),
+   ("Conflict control", "Any shared service from a Consortium business needs a written agreement at fair value with published reporting.")]),
+ "/programmes/": ("Programme standards", "assets/programme-food-security.jpg", "Food security parcels prepared in a clean relief warehouse", [
+   ("Needs first", "Each programme starts from verified local need. No programme launches on assumption alone."),
+   ("Measured outcomes", "Every programme defines its outcome measure before launch. Results publish against that measure."),
+   ("Safeguarding always", "Child protection, privacy and complaint routes apply inside every programme from day one.")]),
+ "/events/": ("Event standards", "assets/events-community-hall.jpg", "Community hall prepared for a planned Foundation event", [
+   ("Honest invitations", "Every event page will state date, place, cost and registration terms before registration opens."),
+   ("Accessible by plan", "Venue access, seating and language needs get checked before any event is announced."),
+   ("Reported after", "Attendance, funds raised and costs publish after each event with evidence attached.")]),
+ "/donate/": ("Giving with proof", "assets/programme-care-support.jpg", "Care parcels and folded blankets in a dignified support room", [
+   ("No personal accounts", "Never send money to a personal account in the Foundation name. Official routes publish here only."),
+   ("Restricted gifts stay restricted", "A gift for one programme stays with that programme. Reporting shows the full path."),
+   ("Receipts and records", "Every future donation receives a receipt. Annual reporting reconciles gifts to outcomes.")]),
+ "/volunteer/": ("Volunteering with care", "assets/volunteer-supply-station.jpg", "Volunteer supply station with folded vests and sealed aid kits", [
+   ("Trained before deployed", "Every volunteer completes role training and safeguarding briefing before field work begins."),
+   ("Clear roles", "Each role states time, place, supervisor and safety rules before sign-up opens."),
+   ("Respect both ways", "Volunteers receive expenses guidance, rest breaks and a named contact for concerns.")]),
+ "/transparency/": ("Reporting in depth", "assets/volunteer-supply-station.jpg", "Organised supply station showing counted and recorded aid kits", [
+   ("Published accounts", "Annual accounts publish in full after external audit. Summaries never replace the record."),
+   ("Pledge reporting", "The ten percent pledge transfer publishes with its audit basis every year it applies."),
+   ("Open corrections", "Errors get corrected in public with dates shown. Silent edits never happen here.")]),
+ "/contact/": ("Contact with clarity", "assets/events-community-hall.jpg", "Welcoming community hall prepared for Foundation visitors", [
+   ("Verified routes only", "Contact routes publish here after verification. No other address speaks for the Foundation."),
+   ("Safeguarding first", "A dedicated safeguarding complaint route publishes before any programme begins."),
+   ("Consortium connection", "Business enquiries belong with Omor Consortium. Charity enquiries belong here after routes open.")]),
+}
+
+def extra_section(route: str) -> str:
+    if route not in EXTRA:
+        return ""
+    title, image, alt, cards = EXTRA[route]
+    prefix = "./" if route == "/" else "../"
+    card_html = "".join(
+        f'<article class="card"><h3>{esc(h)}</h3><p>{esc(t)}</p></article>' for h, t in cards
+    )
+    return f"""<section class="section wrap extra-depth">
+  <p class="eyebrow">In depth</p>
+  <h2>{esc(title)}</h2>
+  <img class="extra-image" src="/{image}" alt="{esc(alt)}" width="1600" height="1200" loading="lazy">
+  <div class="card-grid">{card_html}</div>
+  <p class="extra-door">Connected only through <a href="{CONSORTIUM_URL}">Omor Consortium</a>. The Foundation stays independent with separate accounts, separate audit and published transparency.</p>
+</section>"""
 
 
 def page(route: str, label: str, title: str, description: str, body: str) -> str:
@@ -303,6 +356,7 @@ def page(route: str, label: str, title: str, description: str, body: str) -> str
 {breadcrumbs(route, label)}
 <main id="main">
 {body}
+{extra_section(route)}
 </main>
 {footer()}
 <noscript><style>.main-nav{{display:block !important}}.nav-toggle,.theme-toggle,.search-box{{display:none !important}}</style></noscript>
@@ -400,10 +454,10 @@ def home_body() -> str:
     <div class="hero-visual" aria-label="Planned programme areas">
       <div class="visual-note">{icon('globe')}<p><strong>National and international operations</strong>Partner due diligence, sanctions checks and delivery proof come before any transfer.</p></div>
       <div class="tile-grid">
-        <figure class="tile tile-photo"><img src="/assets/tile-relief-warehouse.jpg" alt="Relief warehouse shelves stacked with aid sacks and boxes" width="800" height="600" loading="eager"><figcaption>Relief stores, planned</figcaption></figure>
-        <figure class="tile tile-photo"><img src="/assets/tile-clean-water-pump.jpg" alt="Green hand pump pouring clean water into a steel basin" width="800" height="600" loading="eager"><figcaption>Clean water, planned</figcaption></figure>
-        <figure class="tile tile-photo"><img src="/assets/tile-education-building.jpg" alt="Brick community education building in warm evening light" width="800" height="600" loading="lazy"><figcaption>Education, planned</figcaption></figure>
-        <figure class="tile tile-photo"><img src="/assets/tile-medical-kit.jpg" alt="Medical aid kit with supplies arranged on a dark table" width="800" height="600" loading="lazy"><figcaption>Medical camps, planned</figcaption></figure>
+        <figure class="tile tile-photo"><img src="/assets/tile-relief-warehouse.jpg" alt="Relief warehouse shelves stacked with aid sacks and boxes" width="1600" height="1200" loading="eager"><figcaption>Relief stores, planned</figcaption></figure>
+        <figure class="tile tile-photo"><img src="/assets/tile-clean-water-pump.jpg" alt="Green hand pump pouring clean water into a steel basin" width="1600" height="1200" loading="eager"><figcaption>Clean water, planned</figcaption></figure>
+        <figure class="tile tile-photo"><img src="/assets/tile-education-building.jpg" alt="Brick community education building in warm evening light" width="1600" height="1200" loading="lazy"><figcaption>Education, planned</figcaption></figure>
+        <figure class="tile tile-photo"><img src="/assets/tile-medical-kit.jpg" alt="Medical aid kit with supplies arranged on a dark table" width="1600" height="1200" loading="lazy"><figcaption>Medical camps, planned</figcaption></figure>
       </div>
     </div>
   </div>

@@ -1,5 +1,11 @@
 # Change log
 
+## Interconnection and depth 0.4.0 — 2 January 2027
+
+- Outward links go only to Omor Consortium, the sole direct connection, plus pages inside this site. Nothing else.
+- Every header page gained an in-depth section with three standards cards and a 1600x1200 image. Four new exact images added.
+- Independence and separate accounts stay explicit on every page.
+
 ## Footer gap fix round 2: 0.3.4 — 2 January 2027
 
 - Footer tightened further on desktop and phone: no top margin band, compact padding, balanced two-column Explore links, tight bar and legal lines.

@@ -1091,3 +1091,9 @@ main > .section:last-child { padding-bottom: var(--space-3); }
   .footer-grid { gap: 0.5rem; margin-bottom: 0.5rem; }
   .footer-bar { margin-top: 0.4rem; padding-block: 0.4rem; }
 }
+
+/* ---------- Depth sections 0.4.0 ---------- */
+.extra-depth h2 { margin-bottom: var(--space-3); }
+.extra-image { width: 100%; height: auto; border-radius: 1rem; border: 1px solid var(--border); margin-bottom: var(--space-3); display: block; }
+.extra-door { margin-top: var(--space-3); color: var(--muted); }
+.extra-door a, .site-footer a { color: var(--accent); }
