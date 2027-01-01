@@ -1028,3 +1028,27 @@ body { letter-spacing: 0.002em; }
   .hero-visual { border-radius: 0 0 0 3rem; }
   .header-heart { display: none; }
 }
+
+/* ---------- Width audit hardening 0.3.1 ----------
+   Mobile to TV, both themes: no clipping, no overlap, no horizontal
+   scroll. Footer stacks cleanly and never cuts off. */
+html, body { overflow-x: clip; }
+img, svg, video { max-width: 100%; }
+.footer-grid > *, .footer-bar > *, .split > *, .hero-grid > *,
+.pledge > *, .metric-row > *, .proof-row > * { min-width: 0; }
+.footer-bar nav { flex-wrap: wrap; }
+.footer-links a, .footer-bar nav a { overflow-wrap: anywhere; }
+.site-footer p { overflow-wrap: break-word; }
+@media (max-width: 44rem) {
+  .footer-bar { flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+  .footer-bar nav { gap: var(--space-3); }
+  .metric-row, .proof-row { grid-template-columns: 1fr 1fr; }
+  .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .trust-row { grid-template-columns: 1fr; }
+  .visual-note { max-width: none; }
+}
+@media (max-width: 24rem) {
+  .metric-row, .proof-row { grid-template-columns: 1fr; }
+  .hero h1 { font-size: clamp(2.2rem, 12vw, 2.8rem); }
+  .footer-bar nav { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+}
