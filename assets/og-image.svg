@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Omor Foundation. Dignity first. Proof always.">
+  <rect width="1200" height="630" fill="#073f31"/>
+  <g fill="none" stroke="#c9a35c" stroke-width="2" opacity="0.8">
+    <circle cx="1120" cy="40" r="470"/><circle cx="1120" cy="40" r="390"/>
+    <circle cx="1120" cy="40" r="310"/><circle cx="1120" cy="40" r="230"/>
+  </g>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#c9a35c" stroke-width="2"/>
+  <text x="90" y="128" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="8" fill="#d9b36c">OMOR FOUNDATION</text>
+  <text x="88" y="282" font-family="Georgia, serif" font-size="92" fill="#f6f0e2">Dignity first.</text>
+  <text x="88" y="392" font-family="Georgia, serif" font-size="92" fill="#d9b36c">Proof always.</text>
+  <line x1="90" y1="452" x2="560" y2="452" stroke="#c9a35c" stroke-width="2"/>
+  <text x="90" y="514" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#d8cfb8">Independent charity foundation in planning</text>
+</svg>
