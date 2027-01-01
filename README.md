@@ -1,14 +1,14 @@
-# Omor Foundation website
+# Farzana Foundation website
 
-Repository target: `omor-foundation` on GitHub account `hriduan-workspace`.
+Repository target: `farzana-foundation` on GitHub account `hriduan-workspace`.
 Visibility requirement: public with README included.
 Repository status verified 1 January 2027: public on GitHub with main branch. Hriduan approved checkpoint 0.1.0 for push on 1 January 2027 once the repo is public-ready.
 
-> Planning design only. Nothing is incorporated, registered or funded yet. Omor Foundation is a working name until Hriduan locks the final name. Legal and tax confirmation is required before incorporation, fundraising, registration or foreign transfer.
+> Planning design only. Nothing is incorporated, registered or funded yet. Farzana Foundation name locked by Hriduan on 2 January 2027. Legal and tax confirmation is required before incorporation, fundraising, registration or foreign transfer.
 
 ## Purpose
 
-Website for the independent charity Foundation with working name Omor Foundation. It presents planned charity operations and events with donate, event, volunteer and transparency routes. Independence and separate accounts stay stated plainly on every page.
+Website for the independent charity Foundation named Farzana Foundation. It presents planned charity operations and events with donate, event, volunteer and transparency routes. Independence and separate accounts stay stated plainly on every page.
 
 The corresponding side chat owns this website. Main chat Business Headquarter coordinates cross-brand decisions, routing, approvals and rollups.
 
@@ -66,7 +66,7 @@ Local structure:
 `-- .nojekyll
 ```
 
-Canonicals, Open Graph URLs and sitemap locations carry the live GitHub Pages project address: https://hriduan-workspace.github.io/omor-foundation/. Custom domain is skipped for now by Hriduan direction dated 1 January 2027. Internal links stay relative so clean routes work under the project path.
+Canonicals, Open Graph URLs and sitemap locations carry the live GitHub Pages project address: https://hriduan-workspace.github.io/farzana-foundation/. Custom domain is skipped for now by Hriduan direction dated 1 January 2027. Internal links stay relative so clean routes work under the project path.
 
 Indexing is open for the approved live rebuild. Robots rules allow crawling with the live sitemap address.
 
@@ -160,7 +160,7 @@ Address switch: one file drives every public URL. Edit `site.config.json` only. 
 
 ## Interlink map
 
-- Omor Foundation links directly to Omor Consortium only. Live URL: Not stated.
+- Farzana Foundation links directly to Omor Consortium only. Live URL: Not stated.
 - Omor Consortium showcases the Foundation and promotes its events and operations with donate, event, volunteer and transparency links while stating independence and separate accounts.
 - No subsidiary link appears as a direct partner link on this site.
 - Company support, sponsorship, logistics, produce, legal help and employee volunteering route through Omor Consortium first, then through written agreements at fair value or recorded donation in kind.

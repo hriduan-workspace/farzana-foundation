@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Omor Foundation local static website.
+"""Build the Farzana Foundation local static website.
 
 Locked design: Dignity and Proof.
 Local build only. No push. No deployment.
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-SITE_NAME = "Omor Foundation"
+SITE_NAME = "Farzana Foundation"
 CONSORTIUM_URL = "https://hriduan-workspace.github.io/omor-consortium/"
 
 
@@ -40,7 +40,7 @@ BASE_URL = _CONFIG["base_url"]
 BASE_PATH = _CONFIG["base_path"]
 STATUS_LINE = (
     "Planning design only. Nothing is incorporated, registered or funded yet. "
-    "Omor Foundation is a working name until Hriduan locks the final name."
+    "Farzana Foundation name locked by Hriduan on 2 January 2027."
 )
 
 ROUTES = [
@@ -174,9 +174,9 @@ def header(current: str) -> str:
     return f"""<a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="Omor Foundation home">
-      <span class="brand-mark" aria-hidden="true">O</span>
-      <span><span class="brand-name">OMOR</span><span class="brand-sub">FOUNDATION</span></span>
+    <a class="brand" href="/" aria-label="Farzana Foundation home">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span><span class="brand-name">FARZANA</span><span class="brand-sub">FOUNDATION</span></span>
     </a>
     <nav class="main-nav" data-main-nav aria-label="Main navigation">
       <ul>{''.join(links)}</ul>
@@ -201,7 +201,7 @@ def footer() -> str:
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h2>OMOR FOUNDATION</h2>
+        <h2>FARZANA FOUNDATION</h2>
         <p>Independent charity foundation in planning. Dignity first. Proof always.</p>
         <p>{esc(INDEPENDENCE)}</p>
       </div>
@@ -216,9 +216,9 @@ def footer() -> str:
       </div>
     </div>
     <div class="footer-bar">
-      <a class="brand brand-small" href="/" aria-label="Omor Foundation home">
-        <span class="brand-mark" aria-hidden="true">O</span>
-        <span><span class="brand-name">OMOR</span><span class="brand-sub">FOUNDATION</span></span>
+      <a class="brand brand-small" href="/" aria-label="Farzana Foundation home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span><span class="brand-name">FARZANA</span><span class="brand-sub">FOUNDATION</span></span>
       </a>
       <p>Independent charity foundation — Dignity first. Proof always.</p>
       <nav aria-label="Footer summary"><a href="/transparency/">Transparency</a><a href="/about/">Governance</a><a href="/contact/">Contact</a><span class="footer-lang">◎ EN</span></nav>
@@ -333,7 +333,7 @@ def page(route: str, label: str, title: str, description: str, body: str) -> str
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{BASE_URL}{route}">
 <meta property="og:image" content="{BASE_URL}/assets/og-image.svg">
-<meta property="og:image:alt" content="Omor Foundation. Dignity first. Proof always.">
+<meta property="og:image:alt" content="Farzana Foundation. Dignity first. Proof always.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
@@ -344,7 +344,7 @@ def page(route: str, label: str, title: str, description: str, body: str) -> str
 <script>
 (function () {{
   var saved = null;
-  try {{ saved = localStorage.getItem("omor-foundation-theme"); }} catch (error) {{ saved = null; }}
+  try {{ saved = localStorage.getItem("farzana-foundation-theme"); }} catch (error) {{ saved = null; }}
   var dark = saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
   document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
 }})();
@@ -505,7 +505,7 @@ def home_body() -> str:
         <li>{icon('shield')}<strong>Safeguarding</strong><span>Protection and dignity</span></li>
         <li>{icon('bank')}<strong>Governance</strong><span>Board and oversight</span></li>
       </ul>
-      <p class="panel-foot">Independent governance. Founder: Hriduan Omor Siam. Omor Foundation is solely connected to Omor Consortium. <a href="/transparency/">Read the transparency standard →</a></p>
+      <p class="panel-foot">Independent governance. Founder: Hriduan Omor Siam. Farzana Foundation is solely connected to Omor Consortium. <a href="/transparency/">Read the transparency standard →</a></p>
     </div>
   </div>
 </section>
@@ -936,28 +936,28 @@ def not_found_body() -> str:
 
 
 PAGES = [
-    ("/", "Home", "Omor Foundation — Dignity first. Proof always.",
+    ("/", "Home", "Farzana Foundation — Dignity first. Proof always.",
      "Independent charity foundation in planning with separate accounts, safeguarding, published transparency and a 10 percent net profit pledge through Omor Consortium.",
      home_body),
-    ("/about/", "About", "About — Omor Foundation",
-     "Independence, governance, safeguarding, money rules and the 10 percent pledge for the planned Omor Foundation.",
+    ("/about/", "About", "About — Farzana Foundation",
+     "Independence, governance, safeguarding, money rules and the 10 percent pledge for the planned Farzana Foundation.",
      about_body),
-    ("/programmes/", "Programmes", "Programmes — Omor Foundation",
+    ("/programmes/", "Programmes", "Programmes — Farzana Foundation",
      "Planned relief, education, medical camps, clean water, food security and family support with published proof standards.",
      programmes_body),
-    ("/events/", "Events", "Events — Omor Foundation",
+    ("/events/", "Events", "Events — Farzana Foundation",
      "Planned charity events with published budget, receipts, delivery proof and remaining funds. No event is scheduled yet.",
      events_body),
-    ("/donate/", "Donate", "Donate — Omor Foundation",
-     "Donation readiness gates for the planned Omor Foundation. No donation route is open yet.",
+    ("/donate/", "Donate", "Donate — Farzana Foundation",
+     "Donation readiness gates for the planned Farzana Foundation. No donation route is open yet.",
      donate_body),
-    ("/volunteer/", "Volunteer", "Volunteer — Omor Foundation",
+    ("/volunteer/", "Volunteer", "Volunteer — Farzana Foundation",
      "Planned volunteer roles with safeguarding, vetting, training and supervision before intake opens.",
      volunteer_body),
-    ("/transparency/", "Transparency", "Transparency — Omor Foundation",
+    ("/transparency/", "Transparency", "Transparency — Farzana Foundation",
      "Published transparency standard with separate accounts, audit, delivery proof and the 10 percent transfer record.",
      transparency_body),
-    ("/contact/", "Contact", "Contact — Omor Foundation",
+    ("/contact/", "Contact", "Contact — Farzana Foundation",
      "Foundation contact channels publish after verification. Current values read Not stated.",
      contact_body),
 ]
@@ -974,14 +974,14 @@ def write_page(route: str, content: str) -> None:
 
 def make_og_image() -> None:
     """Create the social card image as SVG text. Abstract design only."""
-    svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Omor Foundation. Dignity first. Proof always.">
+    svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Farzana Foundation. Dignity first. Proof always.">
   <rect width="1200" height="630" fill="#073f31"/>
   <g fill="none" stroke="#c9a35c" stroke-width="2" opacity="0.8">
     <circle cx="1120" cy="40" r="470"/><circle cx="1120" cy="40" r="390"/>
     <circle cx="1120" cy="40" r="310"/><circle cx="1120" cy="40" r="230"/>
   </g>
   <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#c9a35c" stroke-width="2"/>
-  <text x="90" y="128" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="8" fill="#d9b36c">OMOR FOUNDATION</text>
+  <text x="90" y="128" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="8" fill="#d9b36c">FARZANA FOUNDATION</text>
   <text x="88" y="282" font-family="Georgia, serif" font-size="92" fill="#f6f0e2">Dignity first.</text>
   <text x="88" y="392" font-family="Georgia, serif" font-size="92" fill="#d9b36c">Proof always.</text>
   <line x1="90" y1="452" x2="560" y2="452" stroke="#c9a35c" stroke-width="2"/>
@@ -1017,8 +1017,8 @@ def main() -> None:
     not_found = page(
         "/404/",
         "Page not found",
-        "Page not found — Omor Foundation",
-        "Search Omor Foundation site routes or return home.",
+        "Page not found — Farzana Foundation",
+        "Search Farzana Foundation site routes or return home.",
         not_found_body(),
     )
     (ROOT / "404.html").write_text(not_found, encoding="utf-8")

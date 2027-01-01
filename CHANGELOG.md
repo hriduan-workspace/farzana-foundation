@@ -1,5 +1,10 @@
 # Change log
 
+## Rename to Farzana Foundation 0.5.0 — 2 January 2027
+
+- Name locked by Hriduan. Branding, repository, Pages address, config, canonicals, sitemap, documents and deliverables renamed. Old name removed everywhere.
+- Independence, separate accounts and Consortium-only connection unchanged.
+
 ## Interconnection and depth 0.4.0 — 2 January 2027
 
 - Outward links go only to Omor Consortium, the sole direct connection, plus pages inside this site. Nothing else.

@@ -1,4 +1,4 @@
-/* Omor Foundation progressive enhancement.
+/* Farzana Foundation progressive enhancement.
    Content stays readable with JavaScript off. Theme choice persists. */
 (function () {
   "use strict";
@@ -25,7 +25,7 @@
         root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
       try {
-        localStorage.setItem("omor-foundation-theme", next);
+        localStorage.setItem("farzana-foundation-theme", next);
       } catch (error) {
         /* Storage can be unavailable. Theme still applies for this page. */
       }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Local acceptance tests for the Omor Foundation website.
+"""Local acceptance tests for the Farzana Foundation website.
 
 Run from the website root:
     python3 -m unittest discover -s tests -v
@@ -140,7 +140,7 @@ class RouteTests(unittest.TestCase):
 
     def test_internal_links_resolve(self):
         # Project Pages base path: links stay relative so the site works
-        # under /omor-foundation/ with no custom domain.
+        # under /farzana-foundation/ with no custom domain.
         for route in ROUTES:
             for href in parse(route).hrefs:
                 if href.startswith("#") or href.startswith("https://"):
@@ -218,7 +218,7 @@ class ComponentTests(unittest.TestCase):
     def test_404_has_search_and_home_route(self):
         content = (ROOT / "404.html").read_text(encoding="utf-8")
         self.assertIn("data-route-search", content)
-        self.assertIn('href="/omor-foundation/"', content)
+        self.assertIn('href="/farzana-foundation/"', content)
         self.assertIn("Page not found", content)
 
 
@@ -266,7 +266,7 @@ class ContentTruthTests(unittest.TestCase):
 
     def test_working_name_and_planning_status(self):
         for route in ROUTES:
-            self.assertIn("working name", read(route), route)
+            self.assertIn("Farzana Foundation", read(route), route)
             self.assertIn("Nothing is incorporated", read(route), route)
 
     def test_no_external_resources(self):
@@ -329,7 +329,7 @@ class DesignTests(unittest.TestCase):
 
     def test_theme_persistence_and_parity_hooks(self):
         script = (ROOT / "assets" / "site.js").read_text(encoding="utf-8")
-        self.assertIn("omor-foundation-theme", script)
+        self.assertIn("farzana-foundation-theme", script)
         self.assertIn("localStorage.setItem", script)
         home = read("/")
         self.assertIn("prefers-color-scheme: dark", home)
@@ -360,7 +360,7 @@ class ServerTests(unittest.TestCase):
                     f"http://127.0.0.1:{port}{route}", timeout=5
                 ) as response:
                     self.assertEqual(response.status, 200, route)
-                    self.assertIn(b"Omor Foundation", response.read())
+                    self.assertIn(b"Farzana Foundation", response.read())
         finally:
             server.shutdown()
             server.server_close()
@@ -378,14 +378,14 @@ class BaseUrlSwitchTests(unittest.TestCase):
             build_site.BASE_URL = "https://example.org"
             build_site.BASE_PATH = ""
             document = build_site.page(
-                "/about/", "About", "About — Omor Foundation",
+                "/about/", "About", "About — Farzana Foundation",
                 "About the Foundation.", "<p>Body.</p>",
             )
             self.assertIn('<link rel="canonical" href="https://example.org/about/">', document)
             self.assertIn('<meta property="og:url" content="https://example.org/about/">', document)
             self.assertIn('content="https://example.org/assets/og-image.svg"', document)
             self.assertIn('"url": "https://example.org/about/"', document)
-            self.assertNotIn("omor-foundation/", document.replace("https://example.org", ""))
+            self.assertNotIn("farzana-foundation/", document.replace("https://example.org", ""))
             self.assertIn("<loc>https://example.org/about/</loc>", build_site.sitemap_xml())
             self.assertIn("Sitemap: https://example.org/sitemap.xml", build_site.robots_txt())
             # Internal links stay clean and relative through the switch.

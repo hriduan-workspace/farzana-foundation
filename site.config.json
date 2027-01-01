@@ -1,5 +1,5 @@
 {
-  "base_url": "https://hriduan-workspace.github.io/omor-foundation",
-  "base_path": "/omor-foundation",
+  "base_url": "https://hriduan-workspace.github.io/farzana-foundation",
+  "base_path": "/farzana-foundation",
   "note": "One central address switch. When Hriduan connects a custom domain, set base_url to the domain origin with no trailing slash and base_path to an empty string, then rebuild and redeploy. Canonical tags, Open Graph URLs, sitemap, robots, structured data and share links update together. Internal links stay clean and relative."
 }

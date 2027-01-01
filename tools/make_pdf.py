@@ -17,8 +17,8 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = ROOT / "docs" / "omor-foundation-website-plan.md"
-TARGET = ROOT / "docs" / "omor-foundation-website-plan.pdf"
+SOURCE = ROOT / "docs" / "farzana-foundation-website-plan.md"
+TARGET = ROOT / "docs" / "farzana-foundation-website-plan.pdf"
 CONCEPT = (
     ROOT.parent
     / "ui-concepts-2026-12-31"
@@ -99,14 +99,14 @@ def main() -> int:
                 concept_html = f"""
 <h2>Approved concept image</h2>
 <p>Locked design: Dignity and Proof. Sample figures, sample dates and sample totals inside the concept are design samples only. They are not real claims. None of them entered the website build.</p>
-<p><img src="{concept_path.as_uri()}" alt="Approved Omor Foundation Dignity and Proof dark and light concept" style="width:100%"></p>
+<p><img src="{concept_path.as_uri()}" alt="Approved Farzana Foundation Dignity and Proof dark and light concept" style="width:100%"></p>
 """
             except ImportError:
                 concept_html = "<p>Approved concept image: file present locally. Image embedding needs Pillow.</p>"
 
         document = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Omor Foundation Website Plan and Local Build Checkpoint</title>
+<title>Farzana Foundation Website Plan and Local Build Checkpoint</title>
 <style>
 @page {{ margin: 2cm; }}
 body {{ font-family: Georgia, 'Times New Roman', serif; color: #0c352a; line-height: 1.55; font-size: 11.5pt; }}
@@ -120,7 +120,7 @@ img {{ border: 1px solid #b39b5e; }}
 {body}
 {concept_html}
 </body></html>"""
-        html_path = temp / "omor-foundation-website-plan.html"
+        html_path = temp / "farzana-foundation-website-plan.html"
         html_path.write_text(document, encoding="utf-8")
         result = subprocess.run(
             [
@@ -136,7 +136,7 @@ img {{ border: 1px solid #b39b5e; }}
             text=True,
             timeout=180,
         )
-        produced = temp / "omor-foundation-website-plan.pdf"
+        produced = temp / "farzana-foundation-website-plan.pdf"
         if result.returncode != 0 or not produced.is_file():
             print(result.stdout, file=sys.stderr)
             print(result.stderr, file=sys.stderr)
