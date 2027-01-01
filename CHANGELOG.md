@@ -1,5 +1,9 @@
 # Change log
 
+## Footer gap fix round 2: 0.3.4 — 2 January 2027
+
+- Footer tightened further on desktop and phone: no top margin band, compact padding, balanced two-column Explore links, tight bar and legal lines.
+
 ## Footer gap fix 0.3.3 — 2 January 2027
 
 - Footer Explore links flow in two balanced columns on desktop and phone.
