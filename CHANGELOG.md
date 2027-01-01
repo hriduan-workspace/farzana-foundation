@@ -1,5 +1,10 @@
 # Change log
 
+## Width audit and rename pass 0.3.1 — 2 January 2027
+
+- GitHub username renamed to hriduan-workspace. Central base_url in site.config.json updated to the new Pages address in one edit. Every canonical, sitemap, robots, social and structured URL follows.
+- Width audit hardening mobile to TV in both themes: horizontal scroll guard, footer stacking with no cut-off, metric and proof grids collapsing cleanly, hero actions wrapping, trust row stacking on phones.
+
 ## Concept-exact pass 0.3.0 — 1 January 2027
 
 - Module by module against the approved Dignity and Proof concept: slim header with heart and gold Donate pill, italic gold second hero line, four photo tiles inside the emerald globe panel, centred programme cards with gold ring icons, metric transparency panel with proof bar and proof row, slim concept footer bar.

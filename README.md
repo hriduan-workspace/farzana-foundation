@@ -1,6 +1,6 @@
 # Omor Foundation website
 
-Repository target: `omor-foundation` on GitHub account `rdxsiam717-bot`.
+Repository target: `omor-foundation` on GitHub account `hriduan-workspace`.
 Visibility requirement: public with README included.
 Repository status verified 1 January 2027: public on GitHub with main branch. Hriduan approved checkpoint 0.1.0 for push on 1 January 2027 once the repo is public-ready.
 
@@ -66,7 +66,7 @@ Local structure:
 `-- .nojekyll
 ```
 
-Canonicals, Open Graph URLs and sitemap locations carry the live GitHub Pages project address: https://rdxsiam717-bot.github.io/omor-foundation/. Custom domain is skipped for now by Hriduan direction dated 1 January 2027. Internal links stay relative so clean routes work under the project path.
+Canonicals, Open Graph URLs and sitemap locations carry the live GitHub Pages project address: https://hriduan-workspace.github.io/omor-foundation/. Custom domain is skipped for now by Hriduan direction dated 1 January 2027. Internal links stay relative so clean routes work under the project path.
 
 Indexing is open for the approved live rebuild. Robots rules allow crawling with the live sitemap address.
 
