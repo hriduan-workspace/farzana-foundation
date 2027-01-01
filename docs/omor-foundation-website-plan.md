@@ -89,7 +89,7 @@ No subsidiary link appears as a direct partner link. Company support routes thro
 
 ## 10. GitHub Pages and custom domain after approval
 
-Repository target: omor-foundation on GitHub account rdxsiam717-bot. Status verified 1 January 2027: public with main branch. Hriduan approved checkpoint 0.1.0 for push on 1 January 2027 once the repo is public-ready.
+Repository target: omor-foundation on GitHub account hriduan-workspace. Status verified 1 January 2027: public with main branch. Hriduan approved checkpoint 0.1.0 for push on 1 January 2027 once the repo is public-ready.
 
 After Hriduan approval: push to main triggers build, test and Pages deployment through the prepared workflow. Deployment verifies live URL, title, canonical, sitemap, robots, key routes, dark and light parity, mobile layout and interlinks before anyone reports the site live. Rollback is a revert commit plus redeploy, verified live.
 
