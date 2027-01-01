@@ -1,5 +1,10 @@
 # Change log
 
+## Footer gap fix 0.3.3 — 2 January 2027
+
+- Footer Explore links flow in two balanced columns on desktop and phone.
+- Footer top margin, grid gaps, bar spacing and legal spacing compacted. No empty bands beside short columns.
+
 ## High resolution image pass 0.3.2 — 2 January 2027
 
 - All four hero tiles regenerated at 1600 by 1200, double the earlier resolution, same exact subjects, composition, palette and placement.
