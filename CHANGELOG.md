@@ -1,5 +1,10 @@
 # Change log
 
+## High resolution image pass 0.3.2 — 2 January 2027
+
+- All four hero tiles regenerated at 1600 by 1200, double the earlier resolution, same exact subjects, composition, palette and placement.
+- No Bangladesh map is used anywhere on this site, so no map accuracy risk exists. The hero panel keeps its abstract globe arcs.
+
 ## Width audit and rename pass 0.3.1 — 2 January 2027
 
 - GitHub username renamed to hriduan-workspace. Central base_url in site.config.json updated to the new Pages address in one edit. Every canonical, sitemap, robots, social and structured URL follows.
